@@ -15,7 +15,7 @@ body {
 .container {
   background-color: white;
   width: 90%;
-  max-width: 400px;
+  max-width: 450px;
   padding: 20px;
   border-radius: 10px;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
@@ -29,7 +29,7 @@ h1 {
 .input-box {
   display: flex;
   gap: 10px;
-  margin-bottom: 20px;
+  margin-bottom: 15px;
 }
 
 .input-box input {
@@ -52,14 +52,56 @@ h1 {
   background-color: #218838;
 }
 
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.filters {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.filter-button,
+.clear-button {
+  border: none;
+  padding: 8px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #e0e0e0;
+}
+
+.filter-button:hover {
+  background-color: #d0d0d0;
+}
+
+.filter-button.active {
+  background-color: #007bff;
+  color: white;
+}
+
+.clear-button {
+  background-color: #dc3545;
+  color: white;
+}
+
+.clear-button:hover {
+  background-color: #c82333;
+}
+
 ul {
   list-style: none;
 }
 
 li {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  gap: 8px;
   background-color: #eeeeee;
   padding: 10px;
   margin-bottom: 10px;
@@ -67,7 +109,9 @@ li {
 }
 
 li span {
+  flex: 1;
   cursor: pointer;
+  word-break: break-word;
 }
 
 li.completed span {
@@ -77,13 +121,55 @@ li.completed span {
 
 li button {
   border: none;
-  background-color: #dc3545;
   color: white;
   padding: 5px 10px;
   border-radius: 5px;
   cursor: pointer;
 }
 
-li button:hover {
+.edit-button {
+  background-color: #007bff;
+}
+
+.edit-button:hover {
+  background-color: #0069d9;
+}
+
+.delete-button {
+  background-color: #dc3545;
+}
+
+.delete-button:hover {
   background-color: #c82333;
+}
+
+.save-button {
+  background-color: #28a745;
+}
+
+.save-button:hover {
+  background-color: #218838;
+}
+
+.cancel-button {
+  background-color: #6c757d;
+}
+
+.cancel-button:hover {
+  background-color: #5a6268;
+}
+
+.edit-input {
+  flex: 1;
+  min-width: 150px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.empty-message {
+  justify-content: center;
+  color: gray;
+  background-color: transparent;
+  box-shadow: none;
 }

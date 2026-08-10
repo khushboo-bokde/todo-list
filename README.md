@@ -5,8 +5,14 @@ A simple To-Do List web application built with HTML, CSS, and JavaScript.
 ## Features
 
 - Add tasks
+- Edit tasks
 - Delete tasks
 - Mark tasks as completed
+- Filter tasks:
+  - All
+  - Active
+  - Completed
+- Clear all tasks
 - Save tasks using localStorage
 - Tasks remain after page refresh
 

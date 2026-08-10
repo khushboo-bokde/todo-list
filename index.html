@@ -18,7 +18,27 @@
         id="taskInput" 
         placeholder="Enter a new task"
       />
-      <button id="addButton">Add</button>
+      <button id="addButton" type="button">Add</button>
+    </div>
+
+    <div class="toolbar">
+      <div class="filters">
+        <button id="allFilterButton" class="filter-button active" type="button">
+          All
+        </button>
+
+        <button id="activeFilterButton" class="filter-button" type="button">
+          Active
+        </button>
+
+        <button id="completedFilterButton" class="filter-button" type="button">
+          Completed
+        </button>
+      </div>
+
+      <button id="clearAllButton" class="clear-button" type="button">
+        Clear All
+      </button>
     </div>
 
     <ul id="taskList"></ul>
